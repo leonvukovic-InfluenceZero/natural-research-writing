@@ -52,7 +52,7 @@ The checker is advisory. It always exits 0, and a flag is a prompt to look again
 
 ### Claude apps (claude.ai, desktop)
 
-Download `natural-research-writing.skill` from the [latest release](../../releases/latest) and upload it as a skill in Claude's settings.
+Download [`dist/natural-research-writing.skill`](dist/natural-research-writing.skill) and upload it as a skill in Claude's settings.
 
 ### Manual
 
@@ -75,6 +75,7 @@ Copy `skills/natural-research-writing/` into `~/.claude/skills/`.
 
 ```
 .claude-plugin/            plugin and marketplace manifests
+dist/                      packaged .skill file for the Claude apps
 skills/natural-research-writing/
   SKILL.md                 workflow
   references/              universal tells, per-language rules, formats
