@@ -1,0 +1,83 @@
+# German (Deutsch). Format: weight ¦ category ¦ regex ¦ hint
+# Sources: ki-praxisbeispiele.de (40 Beispiele, Sept. 2026), marketing.mindtwo.de (Juli 2026),
+# between-lines.de, contentconsultants.de, Wikipedia "Signs of AI writing".
+
+# --- Einstiege
+3 ¦ opener ¦ \bin der heutigen\s+(schnelllebigen|digitalen|modernen|vernetzten|dynamischen)\s+(Welt|Zeit|Gesellschaft|Arbeitswelt)\b ¦ Weltbeschreibung; mit der ersten konkreten Aussage beginnen
+2 ¦ opener ¦ \b(in der heutigen Zeit|heutzutage|im digitalen Zeitalter|in der heutigen Landschaft)\b ¦ meist streichbar; wenn die Zeit zählt, Jahr nennen
+2 ¦ opener ¦ \bin einer Welt, in der\b ¦ Weltbeschreibung
+2 ¦ opener ¦ \bwichtiger denn je\b ¦ Floskel
+3 ¦ opener ¦ \b(tauchen wir (gemeinsam )?ein|lassen Sie uns (gemeinsam )?eintauchen|lass uns eintauchen|eintauchen in)\b ¦ Lehnübersetzung von "dive in"; einfach anfangen
+2 ¦ opener ¦ \b(werfen wir (nun )?einen (genaueren |näheren )?Blick|schauen wir uns (genauer )?an)\b ¦ Ankündigung statt Inhalt
+2 ¦ opener ¦ \bin diesem (Artikel|Beitrag|Leitfaden)\s+(beleuchten|erfahren|zeigen|erklären|werfen)\b ¦ kündigt den Text an
+2 ¦ opener ¦ \b(stell dir vor|stellen Sie sich vor|haben Sie sich (schon )?(einmal|jemals) gefragt)\b ¦ Standard-Hook
+
+# --- Schlüsse
+3 ¦ closer ¦ \bzusammenfassend (lässt sich (sagen|festhalten)|kann man sagen)\b ¦ Zusammenfassung streichen; mit dem letzten Schritt enden
+3 ¦ closer ¦ \babschließend (lässt sich|kann) (sagen|festhalten|festgehalten werden)\b ¦ Floskel-Fazit
+2 ¦ closer ¦ \b(letztendlich|letzten Endes|alles in allem|im Großen und Ganzen)\b ¦ meist streichbar
+3 ¦ closer ¦ \b(eines ist sicher|es bleibt (abzuwarten|spannend)|die Zukunft bleibt spannend|ist gekommen, um zu bleiben)\b ¦ Standard-Schluss
+3 ¦ closer ¦ \bam Ende des Tages\b ¦ Lehnübersetzung
+2 ¦ closer ¦ \bmit den richtigen (Strategien|Tools|Maßnahmen) steht\b ¦ Werbe-Schluss
+1 ¦ closer ¦ ^Fazit: ¦ Fazit, das nur wiederholt?
+
+# --- Überleitungen als Füllmaterial
+2 ¦ transition ¦ \bes ist (wichtig|entscheidend|wesentlich) zu (beachten|betonen|erwähnen|verstehen)\b ¦ direkt sagen
+1 ¦ transition ¦ \bdarüber hinaus\b ¦ einmal ok; als Kette mechanisch
+1 ¦ transition ¦ \bdes Weiteren\b ¦ einmal ok; als Kette mechanisch
+1 ¦ transition ¦ \bzudem\b ¦ einmal ok; als Kette mechanisch
+2 ¦ transition ¦ \b(ein weiterer (wichtiger )?Aspekt ist|nicht zu vergessen( ist)?|nicht zuletzt)\b ¦ konstruierter Übergang
+2 ¦ transition ¦ \bund genau hier liegt\b ¦ Spannungsfloskel
+2 ¦ transition ¦ \bdie Wahrheit ist:\b ¦ Floskel
+
+# --- Modewörter und große Bilder
+3 ¦ puffery ¦ \bspielt\s+(eine\s+)?(entscheidende|zentrale|wichtige|wesentliche|maßgebliche|bedeutende|Schlüssel)\w*\s+Rolle\b ¦ sagen, was es konkret tut
+2 ¦ puffery ¦ \b(nahtlos\w*|facettenreich\w*|ganzheitlich\w*|maßgeschneidert\w*|bahnbrechend\w*|zukunftssicher\w*|revolutionier\w*|wegweisend\w*)\b ¦ Modewort; konkrete Eigenschaft nennen
+2 ¦ puffery ¦ \b(Gamechanger|Game[- ]Changer|nächste[ns]? Level|umfassende[nr]? Leitfaden)\b ¦ Werbe-Leerformel
+2 ¦ puffery ¦ \b(digitale|dynamische|vielfältige|sich wandelnde) Landschaft\b ¦ Lehnbild aus "landscape"
+2 ¦ puffery ¦ \b(das |sein |ihr )?(volle|ganze)s? Potenzial (aus)?(schöpfen|entfalten|ausschöpfen|freisetzen)\b ¦ Floskel
+2 ¦ puffery ¦ \bunterstreich(t|en) (die|das|den) (Bedeutung|Wichtigkeit|zentrale)\w* ¦ "underscores"
+1 ¦ puffery ¦ \bunterstreich(t|en)\b ¦ oft Ersatz für eine konkrete Aussage
+2 ¦ puffery ¦ \b(der Schlüssel zum Erfolg|Zusammenspiel verschiedenster|vielschichtig\w*)\b ¦ Floskel
+2 ¦ puffery ¦ \b(trägt|tragen) maßgeblich\b ¦ aufgeblasen
+1 ¦ puffery ¦ \b(innovativ\w*|effizient\w*|nachhaltig\w*|essenziell\w*|entscheidend\w*|zentral\w*)\b ¦ austauschbares Adjektiv; Streichprobe machen
+2 ¦ puffery ¦ \b(Zeugnis|Beweis) (für|dafür)\b ¦ "testament to"
+2 ¦ puffery ¦ \b(ebnet|ebnen) den Weg\b ¦ "paves the way"
+2 ¦ puffery ¦ \b(Grenzen (des Möglichen )?verschieben|neue Maßstäbe setzen)\b ¦ Klischee
+
+# --- inhaltlose Verben, Kopula-Vermeidung
+1 ¦ empty-verb ¦ \b(bietet|bieten)\s+(zahlreiche|vielfältige|viele|eine Vielzahl)\b ¦ welche genau?
+1 ¦ empty-verb ¦ \b(ermöglicht|ermöglichen)\b ¦ oft Platzhalter für das echte Verb
+1 ¦ empty-verb ¦ \b(stellt|stellen)\s+\w*\s*dar\b ¦ oft einfach "ist"
+1 ¦ empty-verb ¦ \b(trägt|tragen) (dazu )?bei\b ¦ wozu genau?
+2 ¦ ing-tail ¦ ,\s+was\s+(den|die|das|zu|für)\b[^.]{0,60}\b(reduziert|erhöht|verbessert|stärkt|fördert|unterstreicht|zeigt)\b ¦ angehängtes Fazit mit ", was ..." — eigener Satz oder streichen
+
+# --- 2026-Muster (Graphite/Wikipedia, übertragen)
+2 ¦ era-2026 ¦ \b(das ist wichtig, weil|warum das wichtig ist|deshalb ist das wichtig)\b ¦ Begründungsrahmen; Grund direkt nennen
+2 ¦ era-2026 ¦ \b(besonders wertvoll|schafft Vertrauen|baut Vertrauen auf)\b ¦ neueres Modell-Lieblingswort
+2 ¦ era-2026 ¦ \bdieser (Leitfaden|Artikel) (erklärt|führt)\b ¦ Meta-Rahmen
+
+# --- vage Zuschreibungen, Absicherungen
+2 ¦ vague ¦ \b(Experten|Fachleute|Studien|Kritiker|Beobachter) (sagen|sind sich einig|zeigen|warnen|betonen)\b ¦ welche? nennen oder streichen
+2 ¦ hedge ¦ \b(einerseits)\b[^.]{0,200}\b(andererseits)\b ¦ Pflichtabwägung; Position beziehen, wenn der Text eine braucht
+1 ¦ hedge ¦ \b(könnte|könnten) (möglicherweise|eventuell|unter Umständen)\b ¦ doppelte Absicherung
+2 ¦ hedge ¦ \btrotz (dieser|einiger|der) (Herausforderungen|Hürden)\b ¦ Herausforderungs-Formel
+
+# --- Chat-Reste
+3 ¦ chat ¦ \b(gute|tolle|spannende) Frage! ¦ Chat-Rest
+3 ¦ chat ¦ \bich hoffe,? (diese Informationen|das) (helfen|hilft)\b ¦ Chat-Rest
+3 ¦ chat ¦ \b(möchtest du|möchten Sie),? dass ich\b ¦ Chat-Rest
+3 ¦ chat ¦ \b(hier ist|hier sind) (eine |die )?(überarbeitete|aktualisierte|kurze|detaillierte)\b ¦ Chat-Vorspann
+3 ¦ chat ¦ \b(als (eine )?KI(-Sprachmodell|-Assistent)?,? (kann|habe|bin|darf|muss|möchte) ich|als (ein )?(KI-)?Sprachmodell)\b ¦ Chat-Rest
+3 ¦ chat ¦ \b(lass uns das|lassen Sie uns das) Schritt für Schritt\b ¦ Chat-Rest
+2 ¦ chat ¦ \b(zögern Sie nicht|zögere nicht|melden Sie sich gerne|melde dich gerne)\b ¦ Floskel am Ende (in echter Geschäftsmail nur, wenn natürlich)
+
+# --- Anglizismen / Lehnübersetzungen
+2 ¦ calque ¦ \b(Sinn (machen|macht|machte)|(macht|machen|machte) (\w+ )?Sinn)\b ¦ "Sinn ergeben" / "sinnvoll sein"
+1 ¦ calque ¦ \brealisier(en|t|te)\b[^.]{0,30}\b(dass)\b ¦ "realize" = "erkennen", "merken"
+1 ¦ calque ¦ \beinmal mehr\b ¦ "once more"; "wieder", "erneut"
+
+# --- Kontrastfiguren (gezählt)
+2 ¦ negpar ¦ \bnicht nur\b[^.!?]{1,80}?\bsondern( auch)?\b ¦ "nicht nur ..., sondern auch"
+2 ¦ negpar ¦ \bes geht nicht (nur )?um\b[^.!?]{1,60}?[,;–—-]\s*es geht um\b ¦ "Es geht nicht um X – es geht um Y"
+2 ¦ negpar ¦ \bist kein\w*\b[^.!?]{1,60}?,\s*sondern\b ¦ "ist kein X, sondern Y"

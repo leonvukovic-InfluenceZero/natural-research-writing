@@ -1,0 +1,64 @@
+# French (français). Format: weight ¦ category ¦ regex ¦ hint
+# Sources: tamarinflow.fr (40 patterns, mai 2026), alucare.fr, memoredaction.com,
+# Wikipédia « Aide:Identifier l'usage d'une IA générative » (via tamarinflow), Wikipedia "Signs of AI writing".
+
+# --- ouvertures
+3 ¦ opener ¦ \bdans (le|un) monde (d'aujourd'hui|actuel|moderne|numérique)?\s*(en constante évolution|en perpétuelle mutation|qui change|où)\b ¦ scène du monde ; commencer par le premier fait
+2 ¦ opener ¦ \b(à l'ère (du|de la|des)|à l'heure (du|de la|où)|de nos jours)\b ¦ souvent superflu
+3 ¦ opener ¦ \b(plongeons|plongeons ensemble|plongeons dans|plonger dans l'univers)\b ¦ calque de « dive in »
+2 ¦ opener ¦ \b(explorons|découvrons ensemble|penchons-nous sur|voyons (de plus près|ensemble))\b ¦ annonce au lieu du contenu
+2 ¦ opener ¦ \bdans cet (article|guide|billet),? (nous (allons|verrons|explorerons)|vous découvrirez|on vous explique)\b ¦ le texte s'annonce lui-même
+2 ¦ opener ¦ \b(vous êtes-vous déjà demandé|imaginez (un monde|que))\b ¦ accroche toute faite
+2 ¦ opener ¦ \best en train de (transformer|révolutionner|redéfinir)\b ¦ formule générique
+
+# --- conclusions
+3 ¦ closer ¦ \b(en conclusion|pour conclure|en résumé|pour résumer)\b ¦ finir sur le dernier point utile
+2 ¦ closer ¦ \b(en fin de compte|en somme|au final|somme toute)\b ¦ souvent superflu
+3 ¦ closer ¦ \b(seul l'avenir (le )?dira|les possibilités sont infinies|l'avenir s'annonce (prometteur|radieux)|une chose est (sûre|certaine))\b ¦ fin toute faite
+
+# --- transitions de remplissage
+3 ¦ transition ¦ \b(il est (important|essentiel|crucial) de (noter|souligner|rappeler|garder à l'esprit)|il convient de (noter|souligner|rappeler|préciser))\b ¦ le dire directement
+3 ¦ transition ¦ \bforce est de constater\b ¦ formule figée
+1 ¦ transition ¦ \b(de plus|en outre|par ailleurs|toutefois|néanmoins)\b ¦ une fois ça va ; en cascade ça sonne mécanique
+1 ¦ transition ¦ \bheureusement,\b ¦ souvent un pivot artificiel
+
+# --- vocabulaire gonflé (top 12 tamarinflow + autres)
+2 ¦ puffery ¦ \b(crucial|cruciale|cruciaux|essentiel|essentielle|essentiels|vital|vitale)\b ¦ « important », « qui compte », ou montrer par un fait
+2 ¦ puffery ¦ \b(résolument|incontournable\w*)\b ¦ marqueur IA fréquent
+2 ¦ puffery ¦ \bs'inscri(t|vent|re|vant) dans\b ¦ « faire partie de », « relever de »
+3 ¦ puffery ¦ \btémoignage de\b ¦ « preuve de », « signe de »
+3 ¦ puffery ¦ \bjou(e|ent|er|ait|ant) un rôle (clé|crucial|essentiel|central|déterminant|pivot|majeur|primordial)\b ¦ dire ce que ça fait
+2 ¦ puffery ¦ \b(paysage en (pleine )?évolution|dynamique plus large|paysage (numérique|actuel))\b ¦ métaphore creuse
+1 ¦ puffery ¦ \b(reflète|reflètent|symbolise|symbolisent|incarne|incarnent)\b ¦ souvent « montre » ou « c'est »
+2 ¦ puffery ¦ \b(révolutionn\w+|transformateur\w*|novateur\w*|innovant\w*|holistique\w*|fascinant\w*|époustouflant\w*|sans précédent)\b ¦ mot creux ; propriété concrète ?
+2 ¦ puffery ¦ \b(libérer|exploiter|révéler) (tout )?(le|son|votre) (plein )?potentiel\b ¦ cliché
+2 ¦ puffery ¦ \b(ouvre(nt)? la voie|repousse(nt)? les limites|change(nt)? la donne)\b ¦ cliché
+2 ¦ puffery ¦ \b(univers fascinant|véritable (joyau|pépite)|alliance (parfaite )?entre tradition et modernité)\b ¦ cliché
+
+# --- participes en -ant accrochés
+2 ¦ ing-tail ¦ ,\s+(reflétant|illustrant|soulignant|témoignant|mettant en lumière|renforçant|favorisant|contribuant|garantissant|permettant)\b ¦ analyse superficielle en -ant ; phrase simple ou suppression
+
+# --- attribution vague / prudence
+2 ¦ vague ¦ \b(les experts|les spécialistes|les études|de nombreux (experts|observateurs)) (s'accordent|affirment|montrent|soulignent)\b ¦ lesquels ? nommer ou couper
+1 ¦ hedge ¦ \b(il est possible que|dans une certaine mesure|d'une certaine manière)\b ¦ prudence vide
+2 ¦ hedge ¦ \bmalgré (ces|certains|de nombreux) (défis|obstacles)\b ¦ formule « défis »
+
+# --- restes de chat
+3 ¦ chat ¦ ^(bien sûr|absolument|certainement)\s?[!,.] ¦ reste de chatbot
+3 ¦ chat ¦ \b(excellente|bonne) question\b ¦ reste de chatbot
+3 ¦ chat ¦ \b(j'espère que cela (répond|vous aide|t'aide)|n'hésitez pas à (me )?(demander|poser|contacter))\b ¦ clôture de chatbot
+3 ¦ chat ¦ \b(si vous avez d'autres questions|en tant qu'IA,? (je|j')|en tant que modèle de langage|voici (une version|un résumé|le texte))\b ¦ reste de chatbot
+
+# --- anglicismes / calques
+2 ¦ calque ¦ \bfai(re|t|sait|saient) sens\b ¦ « avoir du sens », « être logique »
+2 ¦ calque ¦ \badress(er|e|ent|é) (un|le|ce|les|ces) (problème|enjeu|sujet|défi)\w*\b ¦ « traiter », « s'attaquer à »
+1 ¦ calque ¦ \ben charge de\b ¦ « chargé de », « responsable de »
+1 ¦ calque ¦ \b(impacter|impacte|impactent|impacté\w*)\b ¦ « toucher », « avoir un effet sur »
+1 ¦ calque ¦ \bêtre en capacité de\b ¦ « pouvoir »
+1 ¦ calque ¦ \bdéfinitivement\b ¦ si « definitely » : « assurément », « sans aucun doute »
+1 ¦ calque ¦ \bbasé(e|s|es)? sur\b ¦ « fondé sur », « à partir de »
+
+# --- parallélismes négatifs
+2 ¦ negpar ¦ \bnon seulement\b[^.!?]{1,80}?\bmais( aussi| également)?\b ¦ « non seulement X, mais aussi Y »
+2 ¦ negpar ¦ \bce n'est pas\b[^.!?]{1,60}?[,;—–]\s*c'est\b ¦ « ce n'est pas X, c'est Y »
+2 ¦ negpar ¦ \bil ne s'agit pas (seulement |simplement )?de\b[^.!?]{1,60}?\bmais\b ¦ « il ne s'agit pas de X, mais de Y »

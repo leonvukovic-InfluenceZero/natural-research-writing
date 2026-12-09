@@ -1,0 +1,14 @@
+{
+  "name": "natural-research-writing",
+  "owner": {
+    "name": "leonvukovic-InfluenceZero"
+  },
+  "plugins": [
+    {
+      "name": "natural-research-writing",
+      "source": "./",
+      "description": "Researches a topic on the web and writes a blog post, newsletter, email, LinkedIn post or report that reads as written by a person. Croatian, English, German, Spanish, French and Italian rules built in; other languages looked up on the web. Includes a checker script for AI-writing tells.",
+      "version": "1.0.0"
+    }
+  ]
+}

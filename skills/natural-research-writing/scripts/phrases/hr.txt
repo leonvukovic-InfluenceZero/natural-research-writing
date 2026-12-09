@@ -1,0 +1,118 @@
+# Croatian (hrvatski). Format: weight ¦ category ¦ regex ¦ hint
+# Sources: Jutarnji/Economist, after5.hr (Graphite), Monitor.hr, Forward.hr, Bug.hr, mpost.io/hr,
+# Hrčak "Kakav je lektor ChatGPT?", LinkedIn (Đorđević, Sršen), IHJJ pravopis.hr.
+# Regexes match stems so that case endings are caught (ključnu ulogu, ključnom ulogom...).
+
+# --- openers that announce instead of saying something
+3 ¦ opener ¦ \bu današnje\w*\s+(brz\w*|ubrzan\w*|digitaln\w*|modern\w*|dinamičn\w*|užurban\w*)\s+(svijet\w*|vrijeme|doba|eri)\b ¦ cut it; start with the first real fact
+2 ¦ opener ¦ \bu današnje vrijeme\b ¦ usually removable; if time matters, give the year
+2 ¦ opener ¦ \bu svijetu (koji se|u kojem|gdje)\b ¦ world-scene opener; start with the point
+2 ¦ opener ¦ \bu (eri|doba)\s+(digital\w*|umjetne|tehnolog\w*|brzih)\b ¦ era opener; cut
+3 ¦ opener ¦ \b(zaronimo|uronimo|zaronite|uronite|zaroniti u|uroniti u)\b ¦ calque of "dive in/delve"; just begin
+2 ¦ opener ¦ \b(pogledajmo|razmotrimo|istražimo)\s+(pobliže|detaljnije|zajedno|što|kako)\b ¦ signposting; skip the announcement
+2 ¦ opener ¦ \bu ovom (članku|tekstu|vodiču|blogu)\s+(ćemo|donosimo|istražujemo|objašnjavamo|saznajte|otkrivamo)\b ¦ announces the article; start with content
+2 ¦ opener ¦ \b(jeste li se ikada zapitali|zamislite (da|svijet|situaciju))\b ¦ stock hook
+
+# --- closers that restate
+3 ¦ closer ¦ \b(zaključno|u zaključku|zaključno rečeno)\b ¦ end on the last useful point instead of a summary
+2 ¦ closer ¦ \b(sve u svemu|ukratko rečeno|za kraj možemo reći)\b ¦ summary closer; cut or replace with a concrete next step
+2 ¦ closer ¦ \bu konačnici\b ¦ calque of "ultimately"; usually removable
+3 ¦ closer ¦ \bna kraju dana\b ¦ calque of "at the end of the day"
+3 ¦ closer ¦ \bsamo će (nam )?vrijeme pokazati\b ¦ stock ending
+3 ¦ closer ¦ \b(mogućnosti su (beskrajne|neograničene)|budućnost (izgleda|je) (svijetl\w*|uzbudljiv\w*)|jedno je sigurno)\b ¦ stock ending
+2 ¦ closer ¦ \bostaje (za )?vidjeti\b ¦ "remains to be seen"; say what is actually expected, with a date if known
+
+# --- signposts and connectors used as padding
+2 ¦ transition ¦ \b(važno je|bitno je|valja|treba|vrijedi|potrebno je)\s+(napomenuti|istaknuti|naglasiti|spomenuti|imati na umu)\b ¦ just state the thing
+1 ¦ transition ¦ \bosim toga\b ¦ fine once; a chain of these reads mechanical
+1 ¦ transition ¦ \bnadalje\b ¦ fine once; a chain reads mechanical
+1 ¦ transition ¦ \bštoviše\b ¦ fine once; a chain reads mechanical
+1 ¦ transition ¦ \bu tom (kontekstu|smislu)\b ¦ often filler
+1 ¦ transition ¦ \bkada je riječ o\b ¦ often filler; name the subject directly
+2 ¦ transition ¦ \bne smijemo zaboraviti\b ¦ padding
+2 ¦ transition ¦ \bkao što (smo|je) (već )?(spomenu|navede|rekl)\w*\b ¦ the reader remembers; cut
+
+# --- significance puffery and stock imagery
+3 ¦ puffery ¦ \b(igra|igraju|igrati|igrao|igrala|igralo|igrali|odigra\w*)\s+(\w+\s+)?(ključn|važn|bitn|presudn|značajn|vitaln|središnj|odlučujuć|nezamjenjiv)\w*\s+ulog\w* ¦ "plays a key role"; say what it does
+2 ¦ puffery ¦ \b(ključn|presudn|odlučujuć)\w*\s+(važnost|značaj|ulog|faktor|element|aspekt)\w* ¦ inflated importance; show it with a fact
+1 ¦ puffery ¦ \bključn\w* ¦ one of the most overused AI adjectives in Croatian
+1 ¦ puffery ¦ \bpresudn\w* ¦ overused; is it really decisive?
+2 ¦ puffery ¦ \b(neizostavn|nezaobilazn|nezamjenjiv)\w* ¦ puffery
+3 ¦ puffery ¦ \bsvjedočanstv\w* ¦ "testament to"; drop it
+3 ¦ puffery ¦ \btapiserij\w* ¦ "rich tapestry"
+2 ¦ puffery ¦ \b(neizbrisiv\w* trag|duboko ukorijenjen\w*|bogat\w* (povijest|nasljeđ|tradicij)\w*)\b ¦ stock heritage phrasing
+2 ¦ puffery ¦ \b(odražava|odražavaju)\s+(šir|dublj)\w* ¦ "reflects broader"; name the actual link or cut
+2 ¦ puffery ¦ \b(podcrtava|podcrtavaju|naglašava važnost|ističe važnost)\b ¦ "underscores"; state the fact
+2 ¦ puffery ¦ \b(utire|utiru|utrti|utro|utrla)\s+put\b ¦ "paves the way"
+2 ¦ puffery ¦ \b(pomic\w*|pomaknu\w*|pomiče|pomiču)\s+granic\w* ¦ "pushes the boundaries"
+3 ¦ puffery ¦ \b(otključa\w*|oslobodi\w*|iskoristi\w*)\s+(\w+\s+)?(puni |pravi )?potencijal\w* ¦ "unlock the potential"
+2 ¦ puffery ¦ \b(na (sljedeću|novu|višu) razinu)\b ¦ "next level"
+2 ¦ puffery ¦ \b(revolucionar|transformativn|inovativn|holističk|holistič|sveobuhvatn|besprijekorn|neprimjetn|vrhunsk|izvanredn|fascinantn|uzbudljiv)\w* ¦ hype adjective; replace with a specific property
+1 ¦ puffery ¦ \bdinamičn\w* ¦ vague; what moves, how fast?
+1 ¦ puffery ¦ \b(krajolik|krajolika|krajoliku)\b ¦ fine for real landscapes; "the AI landscape" is a calque
+2 ¦ puffery ¦ \b(pravi|istinski)\s+(dragulj|biser|raj)\b ¦ travel-brochure cliché
+2 ¦ puffery ¦ \bspoj (tradicije|starog) i (modern|novog|inovacij)\w* ¦ cliché
+2 ¦ puffery ¦ \b(brz\w* tempo razvoja|brzo (se )?razvija\w*)\b ¦ stock phrase; give the actual change
+
+# --- copula avoidance and empty verbs
+2 ¦ copula ¦ \b(služi|služe)\s+kao\b ¦ "serves as"; usually "je"/"su"
+1 ¦ copula ¦ \bpredstavlja\w*\b ¦ often stands in for "je"; check it
+1 ¦ empty-verb ¦ \b(nudi|nude)\s+(brojn|razn|mnog|širok)\w* ¦ "offers numerous"; name them
+1 ¦ empty-verb ¦ \b(pruža|pružaju)\s+(\w+\s+)?(uvid|podršk|priliku|mogućnost|iskustv)\w* ¦ empty verb; what exactly happens?
+1 ¦ empty-verb ¦ \bomogućuje\b ¦ fine once; often hides the real verb
+2 ¦ empty-verb ¦ \bvrijedn\w*\s+uvid\w* ¦ "valuable insights"
+
+# --- 2026-era phrasing (translated from the Graphite study)
+2 ¦ era-2026 ¦ \b(to je važno jer|ovo je važno jer|ovo je bitno jer|zašto je to važno)\b ¦ "this matters because"; just give the reason
+2 ¦ era-2026 ¦ \b(posebno|osobito) vrijed\w* ¦ "especially valuable"
+2 ¦ era-2026 ¦ \bgradi\w* povjerenj\w* ¦ "builds trust"
+2 ¦ era-2026 ¦ \b(ovaj|ovaj je) (vodič|članak) (objašnjava|vas vodi)\b ¦ meta-description of the text
+1 ¦ era-2026 ¦ \b(tiho|neprimjetno)\b ¦ "quietly" — newer models overuse it
+
+# --- hedging and vague attribution
+2 ¦ vague ¦ \b(stručnjaci|znanstvenici|analitičari)\s+(tvrde|kažu|smatraju|ističu|se slažu|upozoravaju)\b ¦ which experts? name them or cut
+1 ¦ vague ¦ \b(istraživanja|studije)\s+(pokazuju|su pokazala|sugeriraju)\b ¦ name the study (who, year)
+2 ¦ vague ¦ \b(mnogi|brojni|neki)\s+(smatraju|vjeruju|tvrde|kritičari|stručnjaci)\b ¦ weasel attribution
+1 ¦ hedge ¦ \b(može se reći|moglo bi se reći|u određenoj mjeri|na neki način)\b ¦ hedge; commit or cut
+2 ¦ hedge ¦ \b(iako su (konkretni|točni) podaci ograničeni|unatoč (brojnim|određenim) izazovima)\b ¦ AI disclaimer/challenges formula
+
+# --- chat residue
+3 ¦ chat ¦ \b(odlično|sjajno|dobro) pitanje\b ¦ chatbot residue
+3 ¦ chat ¦ ^(naravno|svakako|apsolutno)[!,.] ¦ chatbot opener
+3 ¦ chat ¦ \bnadam se da (vam |ti )?(je )?(ovo|ovaj|ovaj tekst|ova informacija)\b ¦ chatbot closer
+3 ¦ chat ¦ \b(slobodno|ne ustručavajte se|ne ustručavaj se)\s+(me\s+)?(pitajte|pitaj|javite|javi|kontaktirajte)\b ¦ chatbot closer
+3 ¦ chat ¦ \bako (imate|imaš) (još |dodatnih )?(pitanja|nedoumica)\b ¦ chatbot closer (fine in a real business email only if natural)
+3 ¦ chat ¦ \b(kao (AI|umjetna inteligencija|jezični model)|rado ću (vam|ti) pomoći)\b ¦ chatbot residue
+3 ¦ chat ¦ ^evo (je|ga|ih|kratkog|detaljnog|revidiran\w*|ažuriran\w*|prijedlog\w*)\b ¦ chat preface
+
+# --- calques from English
+2 ¦ calque ¦ \bna (dnevnoj|tjednoj|mjesečnoj|godišnjoj|redovnoj) bazi\b ¦ calque: "svaki dan", "tjedno", "redovito"
+2 ¦ calque ¦ \bbazira\w*|\bbaziran\w* ¦ calque of "based": "temelji se na", "na temelju"
+2 ¦ calque ¦ \badresira\w* ¦ calque of "address": "riješiti", "baviti se"
+2 ¦ calque ¦ \b(je|su|biti|bit ćete|nije) u mogućnosti\b ¦ "be able to": just "moći"
+2 ¦ calque ¦ \bnapravi\w* razliku\b ¦ "make a difference": say what changes
+1 ¦ calque ¦ \bkao rezultat (toga)?\b ¦ "as a result": "zato", "zbog toga"
+1 ¦ calque ¦ \bu smislu\b ¦ "in terms of": often removable
+1 ¦ calque ¦ \bfokusira\w* ¦ "usredotočiti se"/"usmjeriti se" are more natural
+1 ¦ calque ¦ \bosigura\w*\s+da\b ¦ "ensure that"; often just say what happens
+2 ¦ calque ¦ \bod strane\b ¦ passive with "od strane" is stiff; make it active
+2 ¦ calque ¦ \bobzirom da\b ¦ standard form is "s obzirom na to da" (or "budući da")
+1 ¦ calque ¦ \bu cilju\b ¦ bureaucratic; "da bi", "kako bi"
+1 ¦ calque ¦ \bpo pitanju\b ¦ journalese; "o", "kad je riječ o"
+
+# --- Serbian forms that slip into model-written Croatian
+3 ¦ serbism ¦ \b(uticaj\w*|tačn\w*|hiljad\w*|sedmic\w*|opštin\w*|bezbed\w*|takođe|porodic\w*|pozorišt\w*|obezbe\w*|saradnj\w*|ćerk\w*|hemij\w*|fudbal\w*|univerzitet\w*|hleb\w*)\b ¦ Serbian form; Croatian: utjecaj, točno, tisuća, tjedan, općina, sigurnost, također, obitelj, kazalište, osigurati, suradnja, kći, kemija, nogomet, sveučilište, kruh
+3 ¦ serbism ¦ \b(uslov|uslovi|uslova|uslovima)\b ¦ Croatian: uvjet, uvjeti
+3 ¦ serbism ¦ \b(nauk[aeiu]|naučn\w*|istorij\w*|istorijsk\w*)\b ¦ Croatian: znanost, znanstveni, povijest, povijesni
+3 ¦ serbism ¦ \b(organizov|realizov|informis|kontrolis|analizov|definis|formulis)\w* ¦ Croatian uses -irati: organizirati, realizirati, informirati
+3 ¦ serbism ¦ \b(kafa|kafu|kafe|voz|vozom|vozu|vreme|deca|decu|dece|reč|reči|mesto)\b ¦ ekavian/Serbian form; Croatian: kava, vlak, vrijeme, djeca, riječ, mjesto
+2 ¦ serbism ¦ \b(uradi(ti|o|la|li|m|š|mo|te)?|urađen\w*)\b ¦ Croatian prefers "napraviti", "učiniti"
+2 ¦ serbism ¦ \b(moram|moraš|moramo|morate|treba|trebalo bi|mogu|možeš|možemo|možete) da (\w+[aeiu]m|\w+š|\w+mo|\w+te)\b ¦ "da + prezent" after a modal is Serbian; Croatian uses the infinitive ("moram ići")
+1 ¦ serbism ¦ \bda li\b ¦ Croatian standard prefers "je li" / "...li"
+1 ¦ serbism ¦ \bukoliko\b ¦ normatively "ako" (ukoliko = u kolikoj mjeri)
+
+# --- negative parallelism (counted together)
+2 ¦ negpar ¦ \bne samo\b[^.!?]{1,80}?\b(nego|već) i\b ¦ "ne samo... nego i"
+2 ¦ negpar ¦ \bnije (samo |tek )?(riječ|stvar) o\b[^.!?]{1,80}?\b(nego|već)\b ¦ "nije riječ o X, nego o Y"
+2 ¦ negpar ¦ \bne radi se (samo |tek )?o\b[^.!?]{1,80}?\b(nego|već|radi se)\b ¦ "ne radi se o X, nego o Y"
+2 ¦ negpar ¦ \b(nije|nisu) (samo|tek)\b[^.!?]{1,80}?(\b(nego|već)\b|[–—-]\s*(to je|to su)\b) ¦ "nije/nisu samo X, nego i Y"

@@ -1,0 +1,91 @@
+# English. Format: weight ¦ category ¦ regex ¦ hint
+# Sources: Wikipedia "Signs of AI writing" (WikiProject AI Cleanup), Pangram "9 signs" (2026),
+# Graphite study via after5.hr, Kobak et al. (Science Advances 2025) excess vocabulary.
+
+# --- openers / closers
+3 ¦ opener ¦ \bin today'?s\s+(fast[- ]paced|digital|ever[- ]changing|rapidly (evolving|changing)|modern|interconnected)\s+(world|landscape|age|era|environment)\b ¦ cut; open with the first real fact
+2 ¦ opener ¦ \bin (an|this) (era|age) (of|where|when)\b ¦ era opener
+2 ¦ opener ¦ \bin a world where\b ¦ world-scene opener
+3 ¦ opener ¦ \b(let'?s|let us)\s+(dive|delve|dig|take a (closer|deeper) look|explore|unpack|break (it|this) down)\b ¦ signposting; just start
+3 ¦ opener ¦ \bdelv(e|es|ed|ing)\b ¦ the classic; use "look at", "go into", or nothing
+2 ¦ opener ¦ \bembark(s|ed|ing)? on\b ¦ cliché
+2 ¦ opener ¦ \b(have you ever wondered|imagine a world)\b ¦ stock hook
+2 ¦ opener ¦ \bthis (article|post|guide) (will )?(explore|explain|walk|dive|look)s?\b ¦ announces itself; start with content
+3 ¦ closer ¦ \bin (conclusion|summary)\b ¦ end on the last useful point instead
+2 ¦ closer ¦ \b(to sum (it )?up|all in all|in a nutshell|ultimately,)\b ¦ summary closer
+3 ¦ closer ¦ \bat the end of the day\b ¦ cliché
+3 ¦ closer ¦ \b(only time will tell|the possibilities are endless|the future (looks|is) bright|exciting times (lie )?ahead|one thing is (certain|clear))\b ¦ stock ending
+2 ¦ closer ¦ \b(it )?remains to be seen\b ¦ say what is actually expected, with a date if known
+2 ¦ closer ¦ \bfuture outlook\b ¦ formulaic section
+
+# --- signposts
+2 ¦ transition ¦ \bit'?s (important|worth|crucial|essential) (to note|noting|to remember|to mention|to consider|mentioning)\b ¦ just state it
+1 ¦ transition ¦ \b(additionally|furthermore|moreover)\b ¦ fine once; chains read mechanical
+1 ¦ transition ¦ \bnotably\b ¦ often filler
+1 ¦ transition ¦ \bwhen it comes to\b ¦ filler; name the subject
+2 ¦ transition ¦ \bthat (said|being said)\b ¦ filler hinge
+
+# --- significance puffery (2023-2025 vocabulary)
+3 ¦ puffery ¦ \b(a|stands as a|serves as a) testament\b ¦ "testament to"
+3 ¦ puffery ¦ \btapestry\b ¦ cliché
+3 ¦ puffery ¦ \bplays? an? (crucial|pivotal|key|vital|significant|central|instrumental) role\b ¦ say what it does
+2 ¦ puffery ¦ \bpivotal\b ¦ inflated importance
+2 ¦ puffery ¦ \b(underscor|highlight)(e|es|ed|ing) the (importance|need|significance|role)\b ¦ state the fact
+2 ¦ puffery ¦ \bunderscor(e|es|ed|ing)\b ¦ overused verb
+2 ¦ puffery ¦ \b(reflects?|reflecting) (a )?broader\b ¦ name the link or cut
+2 ¦ puffery ¦ \b(setting the stage|indelible mark|deeply rooted|rich (history|heritage|cultural))\b ¦ heritage cliché
+2 ¦ puffery ¦ \b(evolving|ever[- ]evolving|dynamic|shifting) landscape\b ¦ "landscape" metaphor
+1 ¦ puffery ¦ \blandscape\b ¦ fine for scenery; as metaphor it's a tell
+2 ¦ puffery ¦ \b(nestled|boasts?|vibrant|bustling|breathtaking|must[- ]visit)\b ¦ brochure language
+2 ¦ puffery ¦ \b(groundbreaking|game[- ]?changer|game[- ]changing|revolutioni[sz]\w*|transformative|cutting[- ]edge|state[- ]of[- ]the[- ]art|unparalleled|seamless(ly)?|holistic|robust|synerg\w+)\b ¦ hype; replace with a specific property
+3 ¦ puffery ¦ \b(unlock(s|ed|ing)?|unleash(es|ed|ing)?|harness(es|ed|ing)?)\s+(the\s+)?(full\s+)?(power|potential)\b ¦ cliché
+2 ¦ puffery ¦ \bpav(e|es|ed|ing) the way\b ¦ cliché
+2 ¦ puffery ¦ \bpush(es|ed|ing)? the (boundaries|envelope)\b ¦ cliché
+2 ¦ puffery ¦ \bnavigat(e|es|ed|ing) the (complexities|challenges|landscape|world)\b ¦ cliché
+2 ¦ puffery ¦ \b(take|taking|takes) (it|things|your \w+) to the next level\b ¦ cliché
+2 ¦ puffery ¦ \b(intricate|intricacies|meticulous(ly)?|interplay|multifaceted|nuanced)\b ¦ AI-favoured adjective
+1 ¦ puffery ¦ \b(crucial|vital|essential)\b ¦ fine once; repeated it reads inflated
+1 ¦ puffery ¦ \b(garner(s|ed|ing)?|bolster(s|ed|ing)?|foster(s|ed|ing)?|showcas(e|es|ed|ing)|leverag(e|es|ed|ing)|enhanc(e|es|ed|ing)|empower(s|ed|ing)?|streamlin(e|es|ed|ing))\b ¦ AI-era verb; plainer word?
+2 ¦ puffery ¦ \b(realm|in the realm of|myriad|plethora)\b ¦ inflated word
+2 ¦ puffery ¦ \b(valuable|actionable|key) insights\b ¦ empty phrase
+2 ¦ puffery ¦ \b(comprehensive|ultimate|definitive) guide\b ¦ promotional
+2 ¦ puffery ¦ \bdeep dive\b ¦ cliché
+
+# --- copula avoidance and -ing tails
+2 ¦ copula ¦ \b(serves|stands|acts) as (a|an|the)\b ¦ usually just "is"
+1 ¦ copula ¦ \b(features|offers|boasts) (a|an)\b ¦ often just "has"
+2 ¦ ing-tail ¦ ,\s+(highlighting|underscoring|emphasi[sz]ing|reflecting|showcasing|ensuring|fostering|contributing to|demonstrating|illustrating|signaling|marking)\b ¦ tacked-on "-ing" commentary; make it a sentence or cut
+
+# --- 2026-era phrasing (Graphite study; Wikipedia "mid-2026+")
+3 ¦ era-2026 ¦ \b((this|that|it) matters because|here'?s why (this|it) matters|why (this|it) matters:?)\b ¦ "this matters because"; give the reason without the frame
+1 ¦ era-2026 ¦ \b(this|that|it) (really |truly )?matters\b ¦ fine once; as a recurring frame it's a newer-model habit
+2 ¦ era-2026 ¦ \bespecially valuable\b ¦ newer-model favourite
+2 ¦ era-2026 ¦ \bbuild(s|ing)? trust\b ¦ newer-model favourite
+2 ¦ era-2026 ¦ \b(this guide walks|taken together,? these|helps (to )?understand|the article explains)\b ¦ meta frame
+1 ¦ era-2026 ¦ \b(quietly|dependable|steady|steadily|universally|clearer)\b ¦ newer-model favourite word
+1 ¦ era-2026 ¦ \b(prioriti[sz]e|practical|multifaceted|echoed)\b ¦ newer-model favourite word
+
+# --- vague attribution / hedging
+2 ¦ vague ¦ (?<!the )\b(experts|researchers|scientists|analysts|critics|observers) (say|argue|agree|suggest|note|warn)\b ¦ which ones? name them
+1 ¦ vague ¦ \b(studies|research) (show|shows|suggest|suggests|has shown|have shown)\b ¦ name the study
+2 ¦ vague ¦ \b(some|many) (argue|believe|say)\b ¦ weasel attribution
+2 ¦ hedge ¦ \b(while specific details are limited|it could be argued|may potentially|generally speaking)\b ¦ hedge
+2 ¦ hedge ¦ \bdespite (its|these|the|their) [^.]{0,40}challenges\b ¦ "despite challenges" formula
+2 ¦ hedge ¦ \bfaces? (several|numerous|significant|many) challenges\b ¦ challenges formula
+2 ¦ hedge ¦ \bshould be (treated|seen|viewed) as\b[^.]{0,60}\brather than\b ¦ hedging disclaimer
+
+# --- chat residue
+3 ¦ chat ¦ ^(certainly|absolutely|sure|of course)[!,.] ¦ chatbot opener
+3 ¦ chat ¦ \b(great|excellent|good) question\b ¦ chatbot residue
+3 ¦ chat ¦ \bi hope this (helps|was helpful|gives you)\b ¦ chatbot closer
+3 ¦ chat ¦ \b(feel free to|don'?t hesitate to)\s+(reach out|ask|contact|let me know)\b ¦ chatbot closer
+3 ¦ chat ¦ \blet me know if you('d| would)? (like|want|need)\b ¦ chatbot closer
+3 ¦ chat ¦ \b(as an ai( language model| assistant)?,? i\b|as a language model|i'?d be happy to|i'?m happy to help)\b ¦ chatbot residue
+3 ¦ chat ¦ ^here'?s (a|an|the|your) (revised|updated|quick|brief|detailed|breakdown|summary|overview)\b ¦ chat preface
+2 ¦ chat ¦ \bhere'?s what you need to know\b ¦ chat preface
+
+# --- negative parallelism
+2 ¦ negpar ¦ \bnot (just|only|merely|simply)\b[^.!?]{1,80}?\bbut( also)?\b ¦ "not just X but Y"
+2 ¦ negpar ¦ \b(it'?s|this is|that'?s) not\b[^.!?]{1,50}?[,;—–-]\s*(it'?s|this is|that'?s)\b ¦ "it's not X, it's Y"
+2 ¦ negpar ¦ \bisn'?t (just |only )?about\b[^.!?]{1,60}?\b(it'?s|but) about\b ¦ "isn't about X, it's about Y"
+2 ¦ negpar ¦ \bno [^.!?,]{1,30}, no [^.!?,]{1,30}, just\b ¦ "no X, no Y, just Z"

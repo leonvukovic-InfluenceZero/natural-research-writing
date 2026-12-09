@@ -1,0 +1,60 @@
+# Italian (italiano). Format: weight ¦ category ¦ regex ¦ hint
+# Sources: pangram.com/it (9 segnali, nov. 2026), libero.it, wired.it, wikihow.it, fastweb.it,
+# plagly.ai/it, froglearning.it, exagere.it (De Cesare), Treccani (lineetta).
+
+# --- aperture
+3 ¦ opener ¦ \b(in un|nel) (mondo|panorama|contesto) (in continua|in costante|in rapida) (evoluzione|trasformazione)\b ¦ scena del mondo; parti dal primo fatto
+2 ¦ opener ¦ \b(nel mondo (di oggi|odierno|attuale|digitale)|al giorno d'oggi|nell'era (digitale|moderna|dell'intelligenza))\b ¦ di solito superfluo
+3 ¦ opener ¦ \b(immergiamoci|tuffiamoci|addentriamoci)\b ¦ calco di "dive in"
+2 ¦ opener ¦ \b(approfondiamo|esploriamo|vediamo (insieme|nel dettaglio|da vicino)|diamo un'occhiata)\b ¦ annuncio invece del contenuto
+2 ¦ opener ¦ \bin questo (articolo|post|testo|blog),? (esploreremo|vedremo|scopriremo|analizzeremo|ti spieghiamo)\b ¦ il testo annuncia sé stesso
+2 ¦ opener ¦ \b(ti sei mai chiesto|immagina (un mondo|di|che))\b ¦ gancio di maniera
+
+# --- chiusure
+3 ¦ closer ¦ \b(in conclusione|per concludere|in sintesi|per riassumere|riassumendo)\b ¦ chiudi sull'ultimo punto utile
+2 ¦ closer ¦ \b(in definitiva|alla fine dei conti|tutto sommato)\b ¦ spesso superfluo
+3 ¦ closer ¦ \b(solo il tempo (lo )?dirà|le possibilità sono infinite|il futuro (è|appare|si prospetta) (luminoso|promettente|radioso))\b ¦ chiusura di maniera
+
+# --- connettivi di riempimento
+3 ¦ transition ¦ \bè (importante|fondamentale|cruciale|essenziale) (sottolineare|notare|ricordare|evidenziare|tenere presente)\b ¦ dillo e basta
+2 ¦ transition ¦ \bvale la pena (sottolineare|notare|ricordare|menzionare)\b ¦ dillo e basta
+1 ¦ transition ¦ \b(inoltre|tuttavia|pertanto|di conseguenza|dunque|quindi)\b ¦ una volta va bene; in catena suona meccanico
+2 ¦ transition ¦ \b(innanzitutto|in primo luogo)\b[^.]{0,400}\bin secondo luogo\b ¦ schema da tema scolastico
+1 ¦ transition ¦ \bsenza dubbio\b ¦ rafforzativo vuoto
+
+# --- lessico gonfio
+3 ¦ puffery ¦ \b(gioca|giocano|giocare|svolge|svolgono|ricopre) un ruolo (chiave|cruciale|fondamentale|essenziale|centrale|decisivo|vitale)\b ¦ di' cosa fa in concreto ("giocare un ruolo" è anche un calco)
+2 ¦ puffery ¦ \b(cruciale|cruciali|fondamentale|fondamentali)\b ¦ abusato; mostralo con un fatto
+2 ¦ puffery ¦ \b(arazzo|testimonianza (di|del|della)|paesaggio (digitale|tecnologico|in evoluzione))\b ¦ "tapestry", "testament", "landscape"
+2 ¦ puffery ¦ \b(rivoluzionari\w*|trasformativ\w*|innovativ\w*|olistic\w*|all'avanguardia|senza soluzione di continuità|stimolant\w*)\b ¦ parola vuota; proprietà concreta?
+1 ¦ puffery ¦ \b(dinamic\w*|efficient\w*|efficienza|ottimizzazione|massimizzare|agevolare|integrazione)\b ¦ lessico ricorrente (fastweb); quantifica
+2 ¦ puffery ¦ \b(sbloccare|liberare|sfruttare) (tutto )?(il|il suo|il proprio) (pieno )?potenziale\b ¦ cliché
+2 ¦ puffery ¦ \b(apre la strada|spiana la strada|spinge(re)? i limiti|cambia le regole del gioco)\b ¦ cliché
+2 ¦ puffery ¦ \bpanorama\b ¦ luogo astratto; quale parte concreta?
+
+# --- gerundi appesi
+2 ¦ ing-tail ¦ ,\s+(sottolineando|evidenziando|riflettendo|garantendo|favorendo|contribuendo|dimostrando|consentendo|permettendo)\b ¦ commento appeso in -ando/-endo; frase a sé o taglia
+
+# --- attribuzioni vaghe / cautela
+2 ¦ vague ¦ \b(gli esperti|gli studi|molti esperti|le ricerche) (concordano|affermano|dimostrano|mostrano|sostengono)\b ¦ quali? nominali o taglia
+2 ¦ hedge ¦ \b(si può sostenere che|mentre ci sono (varie|diverse) prospettive|d'altra parte)\b ¦ equilibrio di maniera
+1 ¦ hedge ¦ \bprobabilmente\b ¦ quanto probabile? specifica o togli
+
+# --- residui da chat
+3 ¦ chat ¦ ^(certo|certamente|assolutamente|ottima domanda)[!,.] ¦ residuo da chatbot
+3 ¦ chat ¦ \b(spero che (questo|queste informazioni) (ti|vi) (sia|siano) (utile|utili)|non esitare a (chiedere|contattarmi)|non esitate a)\b ¦ chiusura da chatbot
+3 ¦ chat ¦ \b(come (IA|modello linguistico)|ecco (una versione|un riassunto|il testo))\b ¦ residuo da chatbot
+
+# --- calchi
+2 ¦ calque ¦ \b(fa|fare|faceva) senso\b ¦ "avere senso"
+1 ¦ calque ¦ \b(realizzare|realizzato|realizzo) che\b ¦ "rendersi conto che"
+1 ¦ calque ¦ \b(supportare|supporta|supportano)\b ¦ spesso "sostenere", "aiutare"
+1 ¦ calque ¦ \b(implementare|implementazione)\b ¦ "introdurre", "applicare"
+2 ¦ calque ¦ \bin accordo (a|con) quanto\b ¦ "secondo"
+2 ¦ calque ¦ \beventualmente\b[^.]{0,40}\b(diventer|sarà|arriver)\w* ¦ "eventually" = "alla fine"
+2 ¦ calque ¦ \b(il suo|la sua) legato\b ¦ "legacy" = "eredità"
+
+# --- contrasto "non solo... ma"
+2 ¦ negpar ¦ \bnon solo\b[^.!?]{1,80}?\bma( anche)?\b ¦ "non solo X, ma anche Y"
+2 ¦ negpar ¦ \bnon si tratta (solo |soltanto )?di\b[^.!?]{1,60}?\bma\b ¦ "non si tratta di X, ma di Y"
+2 ¦ negpar ¦ \bnon è (solo |soltanto )?un\w*\b[^.!?]{1,50}?[,;—–]\s*è\b ¦ "non è X, è Y"

@@ -1,0 +1,68 @@
+# Spanish (español). Format: weight ¦ category ¦ regex ¦ hint
+# Sources: walterwrites.ai/es, intellectualead.com/es, inesem.es, genbeta.com, coachway.io/es,
+# hastewire.com/es, RAE (raya, comillas, gerundio).
+
+# --- aperturas
+3 ¦ opener ¦ \ben el (mundo|panorama|entorno)\s+(acelerado|vertiginoso|actual|digital|cambiante|competitivo)\s*(de hoy|actual)?\b ¦ escena del mundo; empieza por el primer dato
+2 ¦ opener ¦ \ben (el mundo|la era|la sociedad) (actual|de hoy|digital|moderna)\b ¦ normalmente sobra
+2 ¦ opener ¦ \ben un mundo (donde|en el que)\b ¦ escena del mundo
+3 ¦ opener ¦ \b(sumerg(irse|ámonos|ete|irnos)|adentr(émonos|arnos))\b ¦ calco de "dive in"; empieza sin más
+2 ¦ opener ¦ \b(echemos un vistazo|desglosemos|exploremos|veamos (más )?de cerca|profundicemos)\b ¦ anuncio en vez de contenido
+2 ¦ opener ¦ \ben este (artículo|post|texto|blog)\s+(exploraremos|te contamos|veremos|analizaremos|descubrirás)\b ¦ el texto se anuncia a sí mismo
+2 ¦ opener ¦ \b(imagina (un escenario|una empresa|que)|alguna vez te has preguntado)\b ¦ gancho de manual
+2 ¦ opener ¦ \b(afrontémoslo|seamos honestos|seamos sinceros)\b ¦ muletilla
+
+# --- cierres
+3 ¦ closer ¦ \b(en conclusión|para concluir|en resumen|para resumir|en síntesis)\b ¦ termina en el último dato útil
+2 ¦ closer ¦ \b(en última instancia|al fin y al cabo|en definitiva)\b ¦ suele sobrar
+3 ¦ closer ¦ \b(solo el tiempo (lo )?dirá|las posibilidades son infinitas|el futuro (es|se presenta) (prometedor|brillante))\b ¦ final de manual
+2 ¦ closer ¦ \bpuntos clave\b ¦ "puntos clave" que repiten la conclusión
+
+# --- conectores de relleno
+3 ¦ transition ¦ \b(cabe (destacar|señalar|mencionar|resaltar)|es importante (destacar|señalar|tener en cuenta|mencionar|recordar)|vale la pena (destacar|señalar|mencionar))\b ¦ dilo sin anunciarlo
+1 ¦ transition ¦ \b(asimismo|adicionalmente|además)\b ¦ bien una vez; en cadena suena mecánico
+1 ¦ transition ¦ \b(por lo tanto|por consiguiente|de igual forma)\b ¦ en cadena suena mecánico
+2 ¦ transition ¦ \ben lo que respecta a\b ¦ relleno
+
+# --- vocabulario inflado
+3 ¦ puffery ¦ \b(juega|juegan|jugar|desempeña|desempeñan)\s+un\s+(papel|rol)\s+(crucial|clave|fundamental|esencial|vital|importante|central|decisivo)\b ¦ di qué hace en concreto
+2 ¦ puffery ¦ \b(sin fisuras|de vanguardia|a la vanguardia|holístic\w*|primordial\w*|transformador\w*|revolucionari\w*|innovador\w*|poderos\w*|robust\w*|sinérgic\w*|encomiable\w*|vibrante\w*|invaluable\w*|ejemplar\w*)\b ¦ palabra comodín; nombra la propiedad concreta
+2 ¦ puffery ¦ \bpunto de inflexión\b ¦ inflado
+2 ¦ puffery ¦ \b(en constante evolución|en continua evolución|panorama cambiante)\b ¦ fórmula
+1 ¦ puffery ¦ \b(panorama|ámbito|ecosistema)\b ¦ lugar abstracto; ¿qué parte concreta?
+1 ¦ puffery ¦ \b(crucial|esencial|fundamental|vital)\w*\b ¦ bien una vez; repetido suena inflado
+2 ¦ puffery ¦ \b(desbloquear|liberar|aprovechar) (todo )?(el|su) (máximo )?potencial\b ¦ cliché
+2 ¦ puffery ¦ \b(allana(r|ndo)? el camino|abre(n)? (la puerta|nuevas posibilidades))\b ¦ cliché
+2 ¦ puffery ¦ \b(testimonio de|un claro reflejo de)\b ¦ "testament to"
+2 ¦ puffery ¦ \bviaje\b[^.]{0,30}\b(transformación|aprendizaje|crecimiento)\b ¦ "journey" metafórico
+2 ¦ puffery ¦ \b(llevar|lleva|llevará) (\w+ )?al siguiente nivel\b ¦ cliché
+2 ¦ puffery ¦ \bprofundizar en\b ¦ calco de "delve into"
+
+# --- gerundios colgados, "poder + infinitivo"
+2 ¦ ing-tail ¦ ,\s+(facilitando|añadiendo|permitiendo|garantizando|destacando|reflejando|subrayando|contribuyendo|fomentando|asegurando|mejorando)\b ¦ gerundio de posterioridad al final (RAE lo desaconseja); haz otra oración
+1 ¦ hedge ¦ \b(puede|pueden|podría|podrían) ser\s+(muy\s+)?(útil|beneficioso|efectivo|complejo)\w*\b ¦ cautela vacía; afirma o cuantifica
+
+# --- atribución vaga / equilibrio forzado
+2 ¦ vague ¦ \b(los expertos (coinciden|señalan|afirman)|los estudios (demuestran|muestran|indican))\b ¦ ¿qué expertos, qué estudio?
+2 ¦ hedge ¦ \bsi bien\b[^.]{0,80}\btambién (presenta|tiene|plantea)\b ¦ equilibrio de manual
+2 ¦ hedge ¦ \bno existe una solución única\b ¦ fórmula neutra
+2 ¦ hedge ¦ \b(tanto si eres|tanto si\b[^.]{0,40}\bcomo si)\b ¦ fórmula simétrica
+
+# --- restos de chat
+3 ¦ chat ¦ ^(¡?claro|¡?por supuesto|¡?desde luego)[!,.] ¦ restos de chatbot
+3 ¦ chat ¦ \b(excelente|buena) pregunta\b ¦ restos de chatbot
+3 ¦ chat ¦ \b(espero que (esto|esta información) te (sea útil|ayude)|no dudes en (preguntar|contactar|escribir))\b ¦ cierre de chatbot
+3 ¦ chat ¦ \b(como (IA|modelo de lenguaje)|aquí (tienes|está) (una versión|un resumen|el texto))\b ¦ restos de chatbot
+
+# --- calcos
+2 ¦ calque ¦ \ben base a\b ¦ RAE: "con base en", "basándose en", "según"
+1 ¦ calque ¦ \ba nivel de\b ¦ suele sobrar ("en", "entre")
+2 ¦ calque ¦ \bes por (eso|ello) que\b ¦ galicismo; "por eso"
+2 ¦ calque ¦ \b(aplicar|aplica|aplicó) (para|a) (un|una|el|la) (puesto|trabajo|beca)\b ¦ anglicismo; "solicitar", "presentarse a"
+1 ¦ calque ¦ \b(remover|remueve)\b ¦ anglicismo si significa "quitar"
+1 ¦ calque ¦ \b(es|fue|son|fueron) (realizad|implementad|desarrollad|llevad)[oa]s? por\b ¦ pasiva perifrástica; prefiere activa o pasiva refleja
+
+# --- contraste "no solo... sino"
+2 ¦ negpar ¦ \bno solo\b[^.!?]{1,80}?\bsino( que)?( también)?\b ¦ "no solo X, sino también Y"
+2 ¦ negpar ¦ \bno se trata (solo )?de\b[^.!?]{1,60}?\bsino\b ¦ "no se trata de X, sino de Y"
+2 ¦ negpar ¦ \bno es (solo |solamente )?un\w*\b[^.!?]{1,50}?[,;—]\s*es\b ¦ "no es X, es Y"
